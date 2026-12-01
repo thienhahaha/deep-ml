@@ -16,26 +16,29 @@ def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) ->
     # Your code here
 
     arr = np.arange(n_samples)
-    if shuffle:
+    arr = np.array(arr)
+    if shuffle == True:
         np.random.shuffle(arr)
 
     result = []
-    base = n_samples // k
-    extra = n_samples % k  
-
+    N = arr.shape[0]
+    base = N // k
+    extra = N % k
     folds = []
     start = 0
+
     for i in range(k):
         size = base
         if i < extra:
             size += 1
-        
+
         folds.append(arr[start: start + size])
         start += size
 
     for i in range(k):
         test = folds[i]
         train = []
+
         for j in range(k):
             if j != i:
                 train.append(folds[j])
