@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:52:23.822Z",
+  "generated_at": "2026-12-08T10:02:52.733Z",
   "items": {
     "problem:173": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-02T09:52:23.557Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:32": {
+      "kind": "problem",
+      "id": "32",
+      "title": "Generate Sorted Polynomial Features",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/32",
+      "path": "problems/0032-generate-sorted-polynomial-features",
+      "first_solved_at": "2026-12-08T10:02:52.019Z",
+      "last_pushed_at": "2026-12-08T10:02:52.019Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
