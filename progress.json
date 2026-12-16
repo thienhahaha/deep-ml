@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:54:25.637Z",
+  "generated_at": "2026-12-16T04:52:10.284Z",
   "items": {
     "problem:173": {
       "kind": "problem",
@@ -143,6 +143,19 @@
       "last_pushed_at": "2026-12-10T09:54:24.593Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:2491": {
+      "kind": "problem",
+      "id": "2491",
+      "title": "Perceptrons: An Exact Test for Linear Separability",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2491",
+      "path": "problems/2491-perceptrons-an-exact-test-for-linear-separability",
+      "first_solved_at": "2026-12-16T04:51:56.695Z",
+      "last_pushed_at": "2026-12-16T04:51:56.695Z",
+      "language": "python",
+      "lines": 110
     }
   }
 }
