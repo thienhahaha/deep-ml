@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:48:13.008Z",
+  "generated_at": "2026-12-20T13:09:59.664Z",
   "items": {
     "problem:173": {
       "kind": "problem",
@@ -208,6 +208,19 @@
       "last_pushed_at": "2026-12-18T13:48:10.632Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1007": {
+      "kind": "problem",
+      "id": "1007",
+      "title": "GPT FeedForward Block (Linear-GELU-Linear)",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1007",
+      "path": "problems/1007-gpt-feedforward-block-linear-gelu-linear",
+      "first_solved_at": "2026-12-20T13:09:54.056Z",
+      "last_pushed_at": "2026-12-20T13:09:54.056Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
