@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:54:21.717Z",
+  "generated_at": "2026-12-23T02:54:56.711Z",
   "items": {
     "problem:173": {
       "kind": "problem",
@@ -268,9 +268,9 @@
       "url": "https://www.deep-ml.com/problems/79",
       "path": "problems/0079-binomial-distribution-probability",
       "first_solved_at": "2026-12-23T02:24:04.288Z",
-      "last_pushed_at": "2026-12-23T02:24:04.288Z",
+      "last_pushed_at": "2026-12-23T02:54:37.896Z",
       "language": "python",
-      "lines": 23
+      "lines": 24
     },
     "problem:80": {
       "kind": "problem",

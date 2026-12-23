@@ -17,6 +17,7 @@ def binomial_probability(n: int, k: int, p: float) -> float:
     result = 1.0
     for i in range(0, n, 1):
         result = math.comb(n, k) * (p ** k) * ((1 - p) ** (n - k))
+    # comb la ham C (k, n) trong math
 
     return result
 
