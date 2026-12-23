@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 21 problems · 1 labs · 1 math · 0 intuition
+**24** solved · 22 problems · 1 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-11-25 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-23 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Perceptrons: An Exact Test for Linear Separability](https://www.deep-ml.com/problems/2491) | medium | 2026-12-16 | [solution](problems/2491-perceptrons-an-exact-test-for-linear-separability) |
+| [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-12-23 | [solution](problems/0132-simulate-markov-chain-transitions) |
 | [Train Logistic Regression with Gradient Descent](https://www.deep-ml.com/problems/106) | hard | 2026-12-10 | [solution](problems/0106-train-logistic-regression-with-gradient-descent) |
 
 ## Labs
