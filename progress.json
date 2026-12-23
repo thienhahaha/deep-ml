@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:27:16.355Z",
+  "generated_at": "2026-12-23T02:24:23.055Z",
   "items": {
     "problem:173": {
       "kind": "problem",
@@ -258,6 +258,19 @@
       "last_pushed_at": "2026-12-20T13:27:15.576Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:79": {
+      "kind": "problem",
+      "id": "79",
+      "title": "Binomial Distribution Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/79",
+      "path": "problems/0079-binomial-distribution-probability",
+      "first_solved_at": "2026-12-23T02:24:04.288Z",
+      "last_pushed_at": "2026-12-23T02:24:04.288Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
