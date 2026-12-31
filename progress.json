@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:22:47.851Z",
+  "generated_at": "2026-12-31T05:33:08.377Z",
   "items": {
     "problem:173": {
       "kind": "problem",
@@ -362,6 +362,19 @@
       "last_pushed_at": "2026-12-31T04:22:23.054Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:105": {
+      "kind": "problem",
+      "id": "105",
+      "title": "Train Softmax Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/105",
+      "path": "problems/0105-train-softmax-regression-with-gradient-descent",
+      "first_solved_at": "2026-12-31T05:32:41.428Z",
+      "last_pushed_at": "2026-12-31T05:32:41.428Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
